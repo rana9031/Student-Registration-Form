@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Student Registration Form</title>
+</head>
+<body>
+   <form action="">
+    <fieldset>
+        <h1>Students Registration Form</h1>
+        <label>Full Name:</label>
+
+        <input type="text" placeholder="Enter Your Name" required autofocus>
+        <br><br>
+        
+        <label>Email:</label>
+        <input type="email" required placeholder="email">
+        <br><br>
+
+        <label for="">Password:</label>
+        <input type="password" required placeholder="password" minlength="8" maxlength="16">
+        <br><br>
+
+        <label for="">Age:</label>
+        <input type="number" min="4" max="25" required>
+        <br><br>
+
+        <label for="">Gender:
+        <input type="radio" checked  value="Gender" name="Gender"> Male
+        <input type="radio" value="Gender" name="Gender"> Female
+        </label>
+        <br><br>
+
+        <label for="">Select Class</label>
+        <select>
+            <option>Select Class</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+        </select>
+        <br><br>
+
+        <label for="">Hobbies:</label>
+        <label for=""><input type="checkbox" checked>Sports</label>
+        <label for=""><input type="checkbox">Reading</label>
+        <label for=""><input type="checkbox">Coding</label>
+        <br><br>
+
+        <label for="">Date Of Birth:</label>
+        <label>
+            <input type="date">
+        </label>
+        <br><br>
+
+        <label for="">Favourite Color:</label>
+        <input type="color">
+        <br><br>
+
+        <label for="">Upload Image</label>
+        <input type="file" multiple>
+        <br><br>
+
+        <label for="">Messages:</label>
+        <textarea name="Expalin" id="Explain" cols="30" rows="5" placeholder="Explain About Yourself"></textarea>
+        <br><br>
+
+        <input type="submit">
+    </fieldset>
+   </form>
+</body>
+</html>
